@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="main-header">
+            <h1>🎯 Smart Event Dashboard</h1>
+        </header>
+
+        <div class="top-section">
+            
+            <section class="card form-card">
+                <h2>Add New Event</h2>
+                <form id="eventForm">
+                    <div class="form-group">
+                        <label for="eventTitle">Event Title:</label>
+                        <input type="text" id="eventTitle" placeholder="e.g. Tech Conference 2026" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventDate">Event Date:</label>
+                        <input type="date" id="eventDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventCategory">Category:</label>
+                        <select id="eventCategory">
+                            <option value="Conference">Conference</option>
+                            <option value="Workshop">Workshop</option>
+                            <option value="Meetup">Meetup</option>
+                            <option value="Competition">Competition</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventDescription">Description:</label>
+                        <textarea id="eventDescription" rows="3" placeholder="Enter event details..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Add Event</button>
+                </form>
+            </section>
+
+            <section class="card events-card">
+                <div class="events-header">
+                    <h2>My Events</h2>
+                    <div class="action-buttons">
+                        <button id="clearBtn" class="btn btn-secondary">Clear All Events</button>
+                        <button id="addSampleBtn" class="btn btn-accent">Add Sample Events</button>
+                    </div>
+                </div>
+
+                <div id="eventsContainer" class="events-list">
+                    <p class="empty-message">No events yet. Add your first event!</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="card dom-demo-card">
+            <h2>DOM Manipulation Demo</h2>
+            
+            <div class="demo-content">
+                <h3>innerText vs innerHTML vs textContent</h3>
+                
+                <div class="comparison-box" id="domDemoBox">
+                    Original HTML: <strong>Bold Text</strong> with spaces
+                </div>
+
+                <ul class="comparison-list">
+                    <li><strong>innerHTML:</strong> Renders HTML tags → <strong>Bold Text</strong> with spaces</li>
+                    <li><strong>innerText:</strong> Removes HTML, collapses spaces → Bold Text with spaces</li>
+                    <li><strong>textContent:</strong> Removes HTML, keeps spaces → Bold Text with spaces</li>
+                </ul>
+
+                <p class="interactive-hint">You pressed: <span id="keyPressDisplay">Shift</span></p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
